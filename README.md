@@ -4,17 +4,17 @@ Material abierto del curso de [JMD Learning](https://jmd-learn.online): cada ses
 
 > Prompts, web, app iOS, animación y video con un agente de IA al lado. Tres lunes, un entregable por sesión: un prototipo que se recorre, una landing publicada y un video hecho con HTML. Tú decides qué se hace y cómo debe verse; el agente escribe el código. Nivel de programación bajo.
 
-**6 sesiones** · 6 dictadas · 5 con grabación · 1 con video resumen
+**6 sesiones** · 6 dictadas · 5 con grabación · 3 con video resumen
 
 ## Sesiones
 
 | # | Grupo | Fecha (hora de Lima) | Sesión | Grabación | Videos |
 |---|---|---|---|---|---|
-| 1 | Grupo de los lunes | lun 26 oct 2026, 9:15 p. m. | [Sesión 1 · Mickey en HTML y el generador de imágenes FLUX](#dl-01) | [▶ ver](https://us06web.zoom.us/rec/share/NNkvy-MYiVjMnuDE9Rj5z6IjR1wchgL4lGDgxoIsN32I-IX1tVQDmup4fb2eJHuP.JLrkwKK3ZJG35c64?pwd=DNPAO8XRKimtTkDq4AAAIAAAAMTz4y_HPz8DwrttEbeNNlb-4-5DPNLXwgST7bOaO4jQZMU1SbU3eBYm7DV8FYJeYjAwMDAwNA) | 2 |
-| 2 | Grupo de los lunes | lun 2 nov 2026, 9:15 p. m. | [Sesión 2 · Web y landing que funcionan](#dl-02) | [▶ ver](https://us06web.zoom.us/rec/share/31D33jzeglSc4IYcXg-r4pd89GOWFEYuz-xe-18Sk1S2OWJA1aKN1yy9QF-7kBVN.6ET9GTpby4Zqzcsi?pwd=DO8esYDnF77-jf6WFwAAIAAAAK-9no7Jk9YPVF2iOK5J2zAGnT7mauDcYaWNdeerUeSm85fEbckWQtiDl5p78FD3BDAwMDAwNA) | — |
+| 1 | Grupo de los lunes | lun 26 oct 2026, 9:15 p. m. | [Sesión 1 · Mickey en HTML y el generador de imágenes FLUX](#dl-01) | [▶ ver](https://us06web.zoom.us/rec/share/NNkvy-MYiVjMnuDE9Rj5z6IjR1wchgL4lGDgxoIsN32I-IX1tVQDmup4fb2eJHuP.JLrkwKK3ZJG35c64?pwd=DNPAO8XRKimtTkDq4AAAIAAAAMTz4y_HPz8DwrttEbeNNlb-4-5DPNLXwgST7bOaO4jQZMU1SbU3eBYm7DV8FYJeYjAwMDAwNA) | 3 |
+| 2 | Grupo de los lunes | lun 2 nov 2026, 9:15 p. m. | [Sesión 2 · Web y landing que funcionan](#dl-02) | [▶ ver](https://us06web.zoom.us/rec/share/31D33jzeglSc4IYcXg-r4pd89GOWFEYuz-xe-18Sk1S2OWJA1aKN1yy9QF-7kBVN.6ET9GTpby4Zqzcsi?pwd=DO8esYDnF77-jf6WFwAAIAAAAK-9no7Jk9YPVF2iOK5J2zAGnT7mauDcYaWNdeerUeSm85fEbckWQtiDl5p78FD3BDAwMDAwNA) | 1 |
 | 3 | Grupo de los lunes | lun 9 nov 2026, 9:15 p. m. | [Sesión 3 · Del prompt al prototipo: tu primera pieza animada con IA abierta](#dl-03) | — | — |
 | 1 | Grupo de los jueves (repaso) | jue 22 oct 2026, 9:15 p. m. | [Sesión 1 · Del prompt al prototipo: tu primera pieza animada con IA abierta](#de-01) | [▶ ver](https://us06web.zoom.us/rec/share/H8dUEe6K-VVV5rQo_FTXhHAzs07r8jPN86sVtPvdWi511ToN91yj7yYTRta5WDAG.zo0f-P6zkyJCTzjN?pwd=DIpeVKTSSQFzp-jO5QAAIAAAACL6f9asFoFdZfyeFVlYxY2IbYyugjmyiH4W1h7v7BhEtuHvP9c36bJ1S_MZs7hB8jAwMDAwNA) | — |
-| 2 | Grupo de los jueves (repaso) | jue 29 oct 2026, 9:15 p. m. | [Sesión 2 · Web y landing que funcionan](#de-02) | [▶ ver](https://us06web.zoom.us/rec/share/-SLVSEMVAC8VXHHqWcpNJyP2ypDfFvFljQ9TcE6gajpX66f3RCMnK3K1yQ7hEBOU.S7ai3WkTW7cx1q7v?pwd=DDDNLNphIfSnu0c0EwAAIAAAAJOK8nHdwRagrF2opnAqaTBg9PY2zyFXCVifV80C-ZSaaPJ7NCDGg3LTMVXwM9ESsjAwMDAwNA) | — |
+| 2 | Grupo de los jueves (repaso) | jue 29 oct 2026, 9:15 p. m. | [Sesión 2 · Web y landing que funcionan](#de-02) | [▶ ver](https://us06web.zoom.us/rec/share/-SLVSEMVAC8VXHHqWcpNJyP2ypDfFvFljQ9TcE6gajpX66f3RCMnK3K1yQ7hEBOU.S7ai3WkTW7cx1q7v?pwd=DDDNLNphIfSnu0c0EwAAIAAAAJOK8nHdwRagrF2opnAqaTBg9PY2zyFXCVifV80C-ZSaaPJ7NCDGg3LTMVXwM9ESsjAwMDAwNA) | 1 |
 | 3 | Grupo de los jueves (repaso) | jue 5 nov 2026, 9:15 p. m. | [Sesión 3 · Animación y video con HyperFrames](#de-03) | [▶ ver](https://us06web.zoom.us/rec/share/SXorUjEckKlWCfWe7euP454AI5UV-ZObE2xS__D2WMFZbTL_dtCfZJ5Sz745YLX1.sJMhW3tdNK57R18G?pwd=DLvZw-fsVQ279wv-egAAIAAAAI-FCwWQeGiltEJ7j3t4YLvVqjJ2cBtcXi5qpdIxzYPvwbtz0m_Q_vklxBKTICOivzAwMDAwNA) | — |
 
 <a id="dl-01"></a>
@@ -31,6 +31,7 @@ Lo que aprendes:
 ▶ **Grabación:** [ver en Zoom](https://us06web.zoom.us/rec/share/NNkvy-MYiVjMnuDE9Rj5z6IjR1wchgL4lGDgxoIsN32I-IX1tVQDmup4fb2eJHuP.JLrkwKK3ZJG35c64?pwd=DNPAO8XRKimtTkDq4AAAIAAAAMTz4y_HPz8DwrttEbeNNlb-4-5DPNLXwgST7bOaO4jQZMU1SbU3eBYm7DV8FYJeYjAwMDAwNA) · código `iVi&2eHY`
 
 🎬 **Videos:**
+- [Resumen en 1 minuto](https://github.com/davrv93/curso-dificil-de-explicar/releases/download/videos/dl-01-resumen-1min.mp4)
 - [Paso a paso: FLUX y tu imagen base (2:10)](https://github.com/davrv93/curso-dificil-de-explicar/releases/download/videos/dl-01-flux-imagen-base.mp4)
 - [Paso a paso: mueve tu imagen (2:17)](https://github.com/davrv93/curso-dificil-de-explicar/releases/download/videos/dl-01-mueve-tu-imagen.mp4)
 
@@ -55,6 +56,9 @@ Lo que aprendes:
 - Publicar la landing en una URL y probarla en el teléfono con el botón de WhatsApp real
 
 ▶ **Grabación:** [ver en Zoom](https://us06web.zoom.us/rec/share/31D33jzeglSc4IYcXg-r4pd89GOWFEYuz-xe-18Sk1S2OWJA1aKN1yy9QF-7kBVN.6ET9GTpby4Zqzcsi?pwd=DO8esYDnF77-jf6WFwAAIAAAAK-9no7Jk9YPVF2iOK5J2zAGnT7mauDcYaWNdeerUeSm85fEbckWQtiDl5p78FD3BDAwMDAwNA) · código `%.2zG%!M`
+
+🎬 **Videos:**
+- [Resumen en 1 minuto](https://github.com/davrv93/curso-dificil-de-explicar/releases/download/videos/dl-02-resumen-1min.mp4)
 
 📂 **Material:**
 - [Programa del taller (PDF, v2)](dificil-de-explicar-lunes/materials/temario-dificil-de-explicar-v2.pdf)
@@ -160,6 +164,9 @@ Lo que aprendes:
 - Publicar la landing en una URL y probarla en el teléfono con el botón de WhatsApp real
 
 ▶ **Grabación:** [ver en Zoom](https://us06web.zoom.us/rec/share/-SLVSEMVAC8VXHHqWcpNJyP2ypDfFvFljQ9TcE6gajpX66f3RCMnK3K1yQ7hEBOU.S7ai3WkTW7cx1q7v?pwd=DDDNLNphIfSnu0c0EwAAIAAAAJOK8nHdwRagrF2opnAqaTBg9PY2zyFXCVifV80C-ZSaaPJ7NCDGg3LTMVXwM9ESsjAwMDAwNA) · código `2wB^crL7`
+
+🎬 **Videos:**
+- [Resumen en 1 minuto](https://github.com/davrv93/curso-dificil-de-explicar/releases/download/videos/de-02-resumen-1min.mp4)
 
 📂 **Material:**
 - [Programa del taller (PDF, v2)](hard-to-explain-diseno/materials/temario-dificil-de-explicar-v2.pdf)
