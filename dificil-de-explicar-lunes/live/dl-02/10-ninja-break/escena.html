@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escena · Ninja Race · rondas de mesa</title>
+<link rel="stylesheet" href="../../comun/escena.css">
+<style>
+:root { --tinta:#14110f; --rojo:#ff3b30; --azul:#14110f; --amarillo:#ffd633; --papel:#fff6dc; --cian:#24c2e0; }
+body {
+  color:var(--tinta);
+  background:radial-gradient(var(--rojo) 18%,transparent 21%) 0 0/14px 14px,
+             radial-gradient(var(--rojo) 18%,transparent 21%) 7px 7px/14px 14px,var(--papel);
+}
+.pogo-live { position:fixed; inset:0; display:grid; grid-template-columns:minmax(280px,32%) 1fr;
+  gap:clamp(10px,1.4vw,24px); padding:clamp(10px,1.4vw,24px); }
+.cartel { position:relative; display:flex; flex-direction:column; gap:clamp(8px,1.1vh,16px); min-height:0;
+  padding:clamp(14px,1.8vw,28px); color:#fff; background:var(--azul); border:5px solid var(--tinta);
+  box-shadow:9px 9px 0 var(--tinta); clip-path:polygon(0 0,100% 1%,98.5% 100%,1% 98%); overflow:hidden; }
+.cartel::before { content:""; position:absolute; inset:0; pointer-events:none;
+  background:radial-gradient(rgba(255,255,255,.17) 19%,transparent 22%) 0 0/10px 10px; }
+.etiqueta,.titulo,.grito,.reglas,.pie { position:relative; }
+.etiqueta { align-self:flex-start; padding:.45em .75em; color:var(--tinta); background:var(--amarillo);
+  border:3px solid var(--tinta); font:800 clamp(10px,.85vw,15px)/1.1 ui-monospace,monospace;
+  letter-spacing:.1em; transform:rotate(-2deg); }
+.titulo { margin:0; color:white; font:italic 900 clamp(42px,5.5vw,100px)/.86 system-ui,sans-serif;
+  letter-spacing:-.05em; text-transform:uppercase; -webkit-text-stroke:3px var(--tinta); paint-order:stroke fill;
+  text-shadow:5px 5px 0 var(--rojo),9px 9px 0 var(--tinta); }
+.titulo span { display:block; color:var(--amarillo); }
+.grito { display:flex; flex-wrap:wrap; gap:7px; font:italic 900 clamp(17px,1.8vw,31px)/1 system-ui,sans-serif; text-transform:uppercase; }
+.grito b { padding:.16em .36em; color:var(--tinta); background:var(--amarillo); border:3px solid var(--tinta); box-shadow:3px 3px 0 var(--tinta); transform:rotate(-3deg); }
+.grito b:nth-child(2) { color:#fff; background:var(--rojo); transform:rotate(2deg); }
+.reglas { display:grid; gap:8px; margin:0; padding:0; list-style:none;
+  font:600 clamp(13px,1.05vw,19px)/1.25 system-ui,sans-serif; }
+.reglas li { padding:.48em .65em; color:var(--tinta); background:#fff; border:3px solid var(--tinta); box-shadow:3px 3px 0 var(--tinta); }
+.reglas li:nth-child(even) { transform:rotate(.6deg); }
+.reglas b { color:var(--rojo); }
+.pie { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:auto; }
+.boton { cursor:pointer; padding:.65em .9em; color:var(--tinta); background:var(--amarillo); border:4px solid var(--tinta);
+  box-shadow:4px 4px 0 var(--tinta); font:800 clamp(12px,.95vw,17px)/1 system-ui,sans-serif; text-transform:uppercase; }
+.boton[aria-pressed="true"] { color:var(--tinta); background:#fff; }
+.boton:active { transform:translate(2px,2px); box-shadow:2px 2px 0 var(--tinta); }
+.estado { min-height:1.2em; color:#fff; font:700 12px/1.25 system-ui,sans-serif; }
+.marco { position:relative; min-height:0; overflow:hidden; background:#0b1d3a; border:5px solid var(--tinta); box-shadow:9px 9px 0 var(--tinta); }
+.marco iframe { display:block; width:100%; height:100%; border:0; background:#ffd633; }
+.boing { background:var(--cian) !important; color:var(--tinta) !important; position:absolute; z-index:2; top:8px; right:16px; padding:.22em .5em; color:#fff; background:var(--rojo);
+  border:4px solid var(--tinta); box-shadow:4px 4px 0 var(--tinta); font:italic 900 clamp(16px,1.7vw,32px)/1 system-ui,sans-serif;
+  transform:rotate(4deg); pointer-events:none; }
+.cargando { position:absolute; inset:0; display:grid; place-items:center; padding:1rem; text-align:center; color:var(--tinta);
+  background:var(--amarillo); font:900 clamp(20px,4vw,42px)/1.1 system-ui,sans-serif; }
+.cargando[hidden] { display:none; }
+@media (max-width:900px),(max-aspect-ratio:1/1) {
+  .pogo-live { grid-template-columns:1fr; grid-template-rows:auto minmax(0,1fr); }
+  .cartel { flex-direction:row; flex-wrap:wrap; align-items:center; gap:8px 12px; }
+  .titulo { font-size:clamp(34px,8vw,62px); }
+  .titulo span { display:inline; }
+  .reglas { display:none; }
+  .pie { margin-top:0; }
+  .etiqueta { font-size:10px; }
+}
+@media (prefers-reduced-motion:reduce) { * { scroll-behavior:auto !important; } }
+</style>
+</head>
+<body>
+<main class="pogo-live" aria-label="Ninja Race en rondas de mesa">
+  <section class="cartel" aria-labelledby="titulo">
+    <span class="etiqueta">LUNES · SESIÓN 2 · BREAK</span>
+    <h1 class="titulo" id="titulo">Ninja <span>Race!</span></h1>
+    <div class="grito" aria-label="Tres carriles, tres vidas"><b>3 carriles</b><b>3 vidas</b><b>¡a tu mesa!</b></div>
+    <ul class="reglas">
+      <li><b>Mesas de tres:</b> corres contra dos compañeros, cada uno en su carril. Si falta gente, KAGE y YUKI completan.</li>
+      <li><b>Espacio</b> salta, <b>← →</b> frena o avanza; doble espacio es <b>Kamui</b>, <b>P</b> Amaterasu y <b>↓</b> Zuum.</li>
+      <li>Rondas de 90 s: gana tu mesa quien más dura sin caerse. Desde la segunda, <b>los de mejor puntaje corren juntos</b>.</li>
+      <li>Sin premios ni sorteo: es la carrera de la clase, con su propia tabla.</li>
+    </ul>
+    <div class="pie">
+      <button type="button" class="boton" id="ver-sala" aria-pressed="false">Ver la sala</button>
+      <span class="estado" id="estado" role="status">Cargando tu acceso…</span>
+    </div>
+  </section>
+  <section class="marco" aria-label="Juego Ninja Race">
+    <span class="boing" aria-hidden="true">¡ZAS!</span>
+    <iframe id="juego" title="Ninja Race · rondas de mesa de la clase" allow="autoplay; fullscreen"></iframe>
+    <div class="cargando" id="cargando" role="status">Conectando a la sala Ninja Race…</div>
+  </section>
+</main>
+<script>
+(() => {
+  // El nombre sale de tu cuenta de JMD Learning (nombre y primer apellido); el juego lo recuerda en este navegador.
+  // Quien enseña abre la sala (todas las mesas en vivo) para proyectarla; el botón alterna entre juego y sala.
+  const frame = document.getElementById("juego");
+  const boton = document.getElementById("ver-sala");
+  const estado = document.getElementById("estado");
+  const cargando = document.getElementById("cargando");
+  const SALA = "/ninja-race/clase/sala";
+  let juegoUrl = "/ninja-race/clase/?lms=1";
+  let enSala = false;
+  frame.addEventListener("load", () => { cargando.hidden = true; });
+  const ver = (sala) => {
+    enSala = sala;
+    boton.setAttribute("aria-pressed", String(sala));
+    boton.textContent = sala ? "Volver a mi carrera" : "Ver la sala";
+    cargando.hidden = false;
+    cargando.textContent = sala ? "Cargando la sala…" : "Volviendo a tu carrera…";
+    frame.src = sala ? SALA : juegoUrl;
+  };
+  fetch("/api/v1/me", { credentials: "same-origin", cache: "no-store" })
+    .then((r) => { if (!r.ok) throw new Error("Inicia sesión en JMD Learning para unirte al LIVE."); return r.json(); })
+    .then((me) => {
+      if (!me || !me.name) throw new Error("No pudimos leer tu cuenta de JMD Learning.");
+      const corto = String(me.name).trim().split(/\s+/).slice(0, 2).join(" ");
+      juegoUrl += "&n=" + encodeURIComponent(corto);
+      const roles = me.roles || [];
+      const ensena = roles.includes("admin") || roles.includes("instructor") || roles.includes("staff");
+      estado.textContent = ensena ? "Proyecta la sala; tus alumnos entran con su nombre y corren por mesas." : "Entra con tu nombre: la ronda te sienta en una mesa de tres.";
+      ver(ensena);
+    })
+    .catch((e) => { estado.textContent = e.message || "No pudimos conectar tu cuenta; recarga el LIVE."; cargando.textContent = estado.textContent; });
+  boton.addEventListener("click", () => ver(!enSala));
+})();
+</script>
+</body>
+</html>
